@@ -10,6 +10,8 @@ the operator's runbook.
 
 The image is published at `ghcr.io/datagems-eosc/dg-app-ui` by the
 [image workflow](https://github.com/datagems-eosc/dg-app-ui/blob/develop/.github/workflows/docker-publish.yml).
+A fork publishes under its own name instead, `ghcr.io/<fork owner>/dg-app-ui`,
+in lowercase.
 
 | Tag | Meaning |
 | --- | --- |
