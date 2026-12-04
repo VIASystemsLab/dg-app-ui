@@ -181,7 +181,7 @@ For more details, see the [NextAuth.js Keycloak provider docs](https://next-auth
 
 ## Prerequisites
 
-- **Node.js**: Version 20.x or higher (see `.nvmrc` for the exact version)
+- **Node.js**: Version 22.x (see `.nvmrc`)
 - **Package Manager**: This project uses `pnpm` (v10). Corepack is enabled, so `pnpm` will be automatically used.
 
 ## Package Manager
@@ -295,7 +295,7 @@ Automatically runs on push and pull requests to `main`, `develop`, and `staging`
 - **Unit tests**: Runs the full Vitest suite (`pnpm run test:unit`)
 - **Security Audit**: Checks for known vulnerabilities in dependencies (non-blocking)
 
-The job runs on Node 20.x. The Vitest step runs every unit test under `src/`; `pnpm run test:onboarding` and `pnpm run test:dataset-permissions` remain for running one feature's selection locally. Browser journeys are not part of CI. Whether a failing check blocks merging depends on branch protection, which is configured outside this repository.
+The job runs on Node 22.x. The Vitest step runs every unit test under `src/`; `pnpm run test:onboarding` and `pnpm run test:dataset-permissions` remain for running one feature's selection locally. Browser journeys are not part of CI. Whether a failing check blocks merging depends on branch protection, which is configured outside this repository.
 
 ### CodeQL Analysis (Static Code Analysis)
 
@@ -338,7 +338,7 @@ The port mapping and healthcheck URL will automatically adjust based on the `FRO
 
 ### Docker Build Requirements
 
-- **Base Image**: Node.js 20 Alpine
+- **Base Image**: Node.js 22 Alpine (`node:22.23.2-alpine3.24`)
 - **Package Manager**: pnpm (automatically enabled via Corepack)
 - **Lock File**: Uses `pnpm-lock.yaml` (not `package-lock.json`)
 

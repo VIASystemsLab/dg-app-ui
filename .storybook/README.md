@@ -7,7 +7,7 @@ without navigating the application.
 
 ## Requirements
 
-- Node 24.14.0 (repo minimum is Node 20)
+- Node 24.14.0 (repo minimum is Node 22)
 - pnpm 10.33.0 (`packageManager` in `package.json`)
 - `pnpm install` completed in `dg-app-ui`
 - Network access on first load: `next/font/google` in `preview.tsx` serves the

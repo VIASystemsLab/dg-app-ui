@@ -587,7 +587,7 @@ node <batch>/evidence/browser-check.mjs --base http://127.0.0.1:3117
 What none of this establishes: authentication, deployed permissions, real
 uploader or group-member access, asynchronous Gateway processing, submission,
 or sharing. The Actions job runs this Vitest selection as part of the full
-suite on Node 20.x (see [Continuous integration](#continuous-integration-task-66)),
+suite on Node 22.x (see [Continuous integration](#continuous-integration-task-66)),
 but it never runs the browser script.
 
 ## Submission ownership (task 6.1, offline subset)
